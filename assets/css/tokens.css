@@ -1,0 +1,92 @@
+:root {
+  /****** Neutrals *********/
+  --c-bg: #F8F2EA;
+  --c-ink: #1D1823;
+  --c-muted: #5F5763;
+  --c-rule: #D9CFC6;
+  --c-footer-bg: var(--c-purple);
+  --c-footer-text: #FFFFFF;
+  --c-footer-rule: rgb(255 255 255 / .4);
+  --c-white: #FFFDF9;
+
+  /****** Rainbow *********/
+  --c-red: #E5483B;
+  --c-orange: #FF7A30;
+  --c-yellow: #FFDD2E;
+  --c-green: #19A462;
+  --c-blue: #2F5DB8;
+  --c-purple: #7B55B0;
+  --c-pink: #FF4FAE;
+
+  /****** Tints *********/
+  --c-pink-tint: #FCE3EE;
+  --c-green-tint: #DDF0E2;
+  --c-blue-tint: #E2E8F6;
+  --c-yellow-tint: #FFF3B8;
+  --c-orange-tint: #FFE5D4;
+  --c-purple-tint: #EBE3F5;
+
+  /****** Highlighters *********/
+  --hl-yellow: var(--c-yellow);
+  --hl-pink: rgb(255 79 174 / .5);
+  --hl-green: rgb(25 164 98 / .4);
+  --hl-blue: rgb(47 93 184 / .35);
+  --hl-orange: rgb(255 122 48 / .45);
+  --hl-purple: rgb(123 85 176 / .35);
+
+  /****** States *********/
+  --c-focus: var(--c-blue);
+  --c-error: #C2261B;
+  --c-success: #0F7A47;
+
+  /****** Typography *********/
+  --f-display: "Archivo", "Archivo fallback", Arial, sans-serif;
+  --f-body: "Atkinson Hyperlegible", "Atkinson Hyperlegible fallback", Arial, sans-serif;
+  --f-label: "Spectral SC", "Spectral SC fallback", Georgia, serif;
+
+  /* Archivo widths. Narrow only from 28px up */
+  --wdth-wide: 112%;
+  --wdth-normal: 100%;
+  --wdth-condensed: 80%;
+  --wdth-narrow: 62%;
+
+  /* Sizes from 360px to 1440px wide */
+  --t-giant: clamp(3.25rem, 1.6rem + 7.4vw, 6.25rem);    /* 52 -> 100px */
+  --t-title-1: clamp(2.75rem, 1.4rem + 6vw, 5.75rem);    /* 44 -> 92px */
+  --t-title-2: clamp(2.125rem, 1.5rem + 2.6vw, 3.5rem);  /* 34 -> 56px */
+  --t-title-3: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);   /* 28 -> 40px */
+  --t-title-4: clamp(1.375rem, 1.2rem + .7vw, 1.875rem); /* 22 -> 30px */
+  --t-lead: clamp(1.1875rem, 1.1rem + .4vw, 1.375rem);   /* 19 -> 22px */
+  --t-body: 1.1875rem;        /* 19px */
+  --t-small: 1.0625rem;       /* 17px */
+  --t-label: .9375rem;        /* 15px */
+  --t-tiny: .875rem;          /* 14px */
+
+  --lh-title: .98;
+  --lh-body: 1.6;
+  --measure: 36em;
+
+  /****** Spacing (4px base) *********/
+  --s-1: .25rem;   /* 4 */
+  --s-2: .5rem;    /* 8 */
+  --s-3: .75rem;   /* 12 */
+  --s-4: 1rem;     /* 16 */
+  --s-5: 1.5rem;   /* 24 */
+  --s-6: 2rem;     /* 32 */
+  --s-7: 3rem;     /* 48 */
+  --s-8: 4rem;     /* 64 */
+  --s-9: 5.5rem;   /* 88 */
+  --s-10: 7rem;    /* 112 */
+
+  --s-section: clamp(var(--s-8), 3rem + 4vw, var(--s-10));
+
+  /****** Layout *********/
+  --container: 75rem;
+  --gutter: clamp(1.25rem, 9.5vw - 1rem, 7.5rem);    /* 20 -> 120px */
+
+  /****** Shapes *********/
+  --stroke: 2px;
+  --stroke-thin: 1px;
+  --radius: 0;
+  --radius-field: 4px;
+}

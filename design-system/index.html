@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Design system · Épis Queer 28</title>
+  <link rel="icon" href="../assets/img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/archivo-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    .ds-section { padding-block: var(--s-9) 0; }
+    .ds-section > .title { margin-bottom: var(--s-3); }
+    .ds-intro { color: var(--c-muted); max-width: var(--measure); margin-bottom: var(--s-7); }
+    .ds-subhead { font-family: var(--f-label); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 1rem; margin: var(--s-7) 0 var(--s-4); padding-top: var(--s-3); border-top: var(--stroke) solid var(--c-ink); }
+    .ds-code { font: .875rem/1.5 ui-monospace, "SF Mono", Menlo, monospace; color: var(--c-muted); }
+
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: var(--s-5); }
+    .swatch__chip { height: 5.5rem; border: var(--stroke-thin) solid rgb(0 0 0 / .08); }
+    .swatch__name { font-weight: 700; margin-top: var(--s-2); line-height: 1.3; }
+
+    .scale { display: grid; gap: var(--s-5); }
+    .scale__row { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: var(--s-5); align-items: baseline; border-bottom: var(--stroke-thin) solid var(--c-rule); padding-bottom: var(--s-5); }
+
+    .spacing { display: grid; gap: var(--s-2); }
+    .spacing__row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); align-items: center; gap: var(--s-4); }
+    .spacing__row i { display: block; height: .75rem; background: var(--c-purple); }
+
+    .showcase { border: var(--stroke-thin) solid var(--c-rule); padding: var(--s-6); background: var(--c-bg); }
+    .showcase + .ds-code { margin-top: var(--s-3); }
+    .illus-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: var(--s-5); align-items: end; }
+    .illus-grid figure { display: grid; gap: var(--s-2); justify-items: start; }
+    .illus-grid figcaption { font-size: var(--t-tiny); color: var(--c-muted); }
+
+    .ds-list { display: grid; gap: var(--s-2); padding-left: 1.2em; margin-top: var(--s-5); }
+    @media (max-width: 48rem) { .scale__row { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <img class="brand__logo" src="../assets/img/logo-texte.webp" alt="Épis Queer 28" width="272" height="297">
+        <span class="brand__tagline">Association<br>LGBTQIA+<br>en Eure-et-Loir</span>
+      </a>
+      <nav class="nav" aria-label="Sections du design system">
+        <ul role="list">
+          <li><a href="#principles">Principes</a></li>
+          <li><a href="#colors">Couleurs</a></li>
+          <li><a href="#typo">Typographie</a></li>
+          <li><a href="#components">Composants</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom: var(--s-section)">
+    <h1 class="title title--giant" style="padding-top: var(--s-7)">Design <span class="title__narrow">system</span></h1>
+    <p class="lead" style="margin-top: var(--s-5)">Valeurs : <code>assets/css/tokens.css</code>. Composants : <code>assets/css/styles.css</code>.</p>
+
+    <section class="ds-section" id="principles">
+      <h2 class="title title--2">Principes</h2>
+      <ul class="ds-list">
+        <li>Tutoiement et écriture inclusive avec le point médian.</li>
+        <li>Pas de date ou d'agenda qui se périme sur le site.</li>
+        <li>Angles droits, pas d'ombres.</li>
+        <li>Un seul surligneur par bloc.</li>
+        <li>Archivo étroit (62&nbsp;%) seulement à partir de 28&nbsp;px.</li>
+        <li>Polices hébergées sur le site.</li>
+      </ul>
+    </section>
+
+    <section class="ds-section" id="colors">
+      <h2 class="title title--2">Couleurs</h2>
+      <p class="ds-intro">Texte toujours en encre. Couleurs vives pour les illustrations et les surligneurs, teintes pâles pour les bandes.</p>
+
+      <h3 class="ds-subhead">Neutres</h3>
+      <div class="swatches">
+        <div><div class="swatch__chip" style="background:var(--c-bg)"></div><p class="swatch__name">Fond</p><p class="ds-code">--c-bg · #F8F2EA</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-ink)"></div><p class="swatch__name">Encre</p><p class="ds-code">--c-ink · #1D1823</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-muted)"></div><p class="swatch__name">Gris</p><p class="ds-code">--c-muted · #5F5763</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-rule)"></div><p class="swatch__name">Filet</p><p class="ds-code">--c-rule · #D9CFC6</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-footer-bg)"></div><p class="swatch__name">Pied de page</p><p class="ds-code">--c-footer-bg = --c-purple</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-white)"></div><p class="swatch__name">Blanc (champs)</p><p class="ds-code">--c-white · #FFFDF9</p></div>
+      </div>
+
+      <h3 class="ds-subhead">Arc-en-ciel</h3>
+      <div class="swatches">
+        <div><div class="swatch__chip" style="background:var(--c-red)"></div><p class="swatch__name">Rouge</p><p class="ds-code">--c-red · #E5483B</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-orange)"></div><p class="swatch__name">Orange</p><p class="ds-code">--c-orange · #FF7A30</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-yellow)"></div><p class="swatch__name">Jaune</p><p class="ds-code">--c-yellow · #FFDD2E</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-green)"></div><p class="swatch__name">Vert</p><p class="ds-code">--c-green · #19A462</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-blue)"></div><p class="swatch__name">Bleu</p><p class="ds-code">--c-blue · #2F5DB8</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-purple)"></div><p class="swatch__name">Violet</p><p class="ds-code">--c-purple · #7B55B0</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-pink)"></div><p class="swatch__name">Rose</p><p class="ds-code">--c-pink · #FF4FAE</p></div>
+      </div>
+
+      <h3 class="ds-subhead">Teintes pâles</h3>
+      <div class="swatches">
+        <div><div class="swatch__chip" style="background:var(--c-green-tint)"></div><p class="swatch__name">Vert pâle</p><p class="ds-code">--c-green-tint</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-pink-tint)"></div><p class="swatch__name">Rose pâle</p><p class="ds-code">--c-pink-tint</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-blue-tint)"></div><p class="swatch__name">Bleu pâle</p><p class="ds-code">--c-blue-tint</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-yellow-tint)"></div><p class="swatch__name">Jaune pâle</p><p class="ds-code">--c-yellow-tint</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-orange-tint)"></div><p class="swatch__name">Orange pâle</p><p class="ds-code">--c-orange-tint</p></div>
+        <div><div class="swatch__chip" style="background:var(--c-purple-tint)"></div><p class="swatch__name">Violet pâle</p><p class="ds-code">--c-purple-tint</p></div>
+      </div>
+
+      <h3 class="ds-subhead">Surligneurs</h3>
+      <p class="title title--3" style="display:flex;flex-wrap:wrap;gap:var(--s-3) var(--s-6)">
+        <span class="hl hl--yellow">jaune</span><span class="hl hl--pink">rose</span><span class="hl hl--green">vert</span><span class="hl hl--blue">bleu</span><span class="hl hl--orange">orange</span><span class="hl hl--purple">violet</span>
+      </p>
+      <p class="ds-code" style="margin-top:var(--s-3)">&lt;span class="hl hl--pink"&gt;...&lt;/span&gt; (jaune par défaut)</p>
+    </section>
+
+    <section class="ds-section" id="typo">
+      <h2 class="title title--2">Typographie</h2>
+      <p class="ds-intro">Archivo pour les titres, Atkinson Hyperlegible pour le texte, Spectral SC pour les petits intitulés. Fichiers dans <code>assets/fonts/</code> (licence SIL OFL).</p>
+      <div class="scale">
+        <div class="scale__row"><span class="ds-code">.title--giant<br>52 -> 100px</span><span class="title title--giant">Ici, tu peux <span class="title__narrow">pousser</span></span></div>
+        <div class="scale__row"><span class="ds-code">.title--1<br>44 -> 92px</span><span class="title title--1">On marche ensemble.</span></div>
+        <div class="scale__row"><span class="ds-code">.title--2<br>34 -> 56px</span><span class="title title--2">Envie de nous rejoindre&#8239;?</span></div>
+        <div class="scale__row"><span class="ds-code">.title--3<br>28 -> 40px</span><span class="title title--3">On se retrouve</span></div>
+        <div class="scale__row"><span class="ds-code">.title--4<br>22 -> 30px</span><span class="title title--4">Le parcours de la Marche</span></div>
+        <div class="scale__row"><span class="ds-code">.narrow .title--4</span><span class="narrow title--4">Samedi 12 juin · 14 h · Place des Épars</span></div>
+        <div class="scale__row"><span class="ds-code">.lead<br>19 -> 22px</span><p class="lead">Épis Queer 28, c'est une bande de personnes LGBTQIA+ et allié·es en Eure-et-Loir.</p></div>
+        <div class="scale__row"><span class="ds-code">texte<br>19px</span><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
+        <div class="scale__row"><span class="ds-code">.brand__name</span><span class="brand__name">Épis Queer 28</span></div>
+        <div class="scale__row"><span class="ds-code">.eyebrow, .label</span><span class="eyebrow">Marche des Fiertés de Chartres</span></div>
+        <div class="scale__row"><span class="ds-code">.text-muted</span><p class="text-muted">Texte d'accompagnement en gris.</p></div>
+      </div>
+
+      <h3 class="ds-subhead">Espacements</h3>
+      <div class="spacing">
+        <div class="spacing__row"><span class="ds-code">--s-1 · 4</span><i style="width:var(--s-1)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-2 · 8</span><i style="width:var(--s-2)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-3 · 12</span><i style="width:var(--s-3)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-4 · 16</span><i style="width:var(--s-4)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-5 · 24</span><i style="width:var(--s-5)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-6 · 32</span><i style="width:var(--s-6)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-7 · 48</span><i style="width:var(--s-7)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-8 · 64</span><i style="width:var(--s-8)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-9 · 88</span><i style="width:var(--s-9)"></i></div>
+        <div class="spacing__row"><span class="ds-code">--s-10 · 112</span><i style="width:var(--s-10)"></i></div>
+      </div>
+    </section>
+
+    <section class="ds-section" id="components">
+      <h2 class="title title--2">Composants</h2>
+
+      <h3 class="ds-subhead">Marque</h3>
+      <div class="showcase" style="display:flex;flex-wrap:wrap;gap:var(--s-7);align-items:center">
+        <span class="brand"><img class="brand__logo" src="../assets/img/logo-texte.webp" alt="Épis Queer 28" width="272" height="297"><span class="brand__tagline">Association<br>LGBTQIA+<br>en Eure-et-Loir</span></span>
+        <span class="brand" style="background:var(--c-footer-bg);padding:var(--s-4) var(--s-5)"><span><span class="brand__name" style="color:var(--c-footer-text)">Épis Queer 28</span><span class="brand__tagline" style="color:var(--c-footer-text)">Association<br>LGBTQIA+<br>en Eure-et-Loir</span></span></span>
+      </div>
+      <p class="ds-code">.brand > img.brand__logo + .brand__tagline. Pied de page : .brand__name + .brand__tagline</p>
+
+      <h3 class="ds-subhead">Navigation</h3>
+      <div class="showcase"><nav class="nav" aria-label="Exemple"><ul role="list"><li><a href="#" aria-current="page">Accueil</a></li><li><a href="#">Marche des Fiertés</a></li><li><a href="#">Contact</a></li></ul></nav></div>
+      <p class="ds-code">Page courante : aria-current="page"</p>
+
+      <h3 class="ds-subhead">Liens et boutons</h3>
+      <div class="showcase">
+        <div class="actions">
+          <a class="link-strong" href="#">Lien fort</a>
+          <a href="#">Lien dans le texte</a>
+          <button class="button" type="button">Envoyer le message</button>
+          <button class="button button--outline" type="button">Bouton secondaire</button>
+        </div>
+      </div>
+      <p class="ds-code">.button : formulaires uniquement</p>
+
+      <h3 class="ds-subhead">Trio</h3>
+      <div class="showcase">
+        <div class="trio" style="padding-bottom:0">
+          <div><img class="trio__icon" src="../assets/img/wheat-green.webp" alt="" width="40" height="50"><h4 class="title title--3"><span class="hl hl--green">On se retrouve</span></h4><p>Des moments conviviaux, ouverts à toutes et tous.</p></div>
+          <div><img class="trio__icon" src="../assets/img/wheat-blue.webp" alt="" width="40" height="50"><h4 class="title title--3"><span class="hl hl--blue">On s'écoute</span></h4><p>Un·e bénévole te répond en toute discrétion.</p></div>
+          <div><img class="trio__icon" src="../assets/img/wheat-pink.webp" alt="" width="40" height="50"><h4 class="title title--3"><span class="hl hl--pink">On défile</span></h4><p>La Marche des Fiertés de Chartres.</p></div>
+        </div>
+      </div>
+      <p class="ds-code">.trio > div > img.trio__icon + .title--3 + p</p>
+
+      <h3 class="ds-subhead">Bandes teintées</h3>
+      <div style="display:grid;gap:var(--s-2)">
+        <div class="band band--green" style="padding:var(--s-5)">.band--green</div>
+        <div class="band band--pink" style="padding:var(--s-5)">.band--pink</div>
+        <div class="band band--blue" style="padding:var(--s-5)">.band--blue</div>
+        <div class="band band--yellow" style="padding:var(--s-5)">.band--yellow</div>
+        <div class="band band--orange" style="padding:var(--s-5)">.band--orange</div>
+        <div class="band band--purple" style="padding:var(--s-5)">.band--purple</div>
+      </div>
+      <p class="ds-code" style="margin-top:var(--s-3)">section.band > .container</p>
+
+      <h3 class="ds-subhead">Points</h3>
+      <div class="showcase">
+        <ul class="points" role="list">
+          <li><div class="points__head"><img class="points__icon" src="../assets/img/wheat-red.webp" alt="" width="32" height="40"><h4 class="title title--4">Accueillir et écouter</h4></div><p>Une ou deux phrases courtes.</p></li>
+          <li><div class="points__head"><img class="points__icon" src="../assets/img/wheat-orange.webp" alt="" width="32" height="40"><h4 class="title title--4">Prévenir le mal-être</h4></div><p>Une ou deux phrases courtes.</p></li>
+          <li><div class="points__head"><img class="points__icon" src="../assets/img/wheat-yellow.webp" alt="" width="32" height="40"><h4 class="title title--4">Prendre soin de sa santé</h4></div><p>Une ou deux phrases courtes.</p></li>
+        </ul>
+      </div>
+      <p class="ds-code">ul.points > li > .points__head (img.points__icon + .title--4) + p</p>
+
+      <h3 class="ds-subhead">Fiche pratique</h3>
+      <div class="showcase">
+        <dl class="facts">
+          <dt>Quand</dt><dd>Samedi 6 juin 2026</dd>
+          <dt>Où</dt><dd>Centre-ville de Chartres</dd>
+          <dt>Combien</dt><dd>Plus de 1&nbsp;100 personnes</dd>
+          <dd class="facts__note">Note facultative sous la fiche.</dd>
+        </dl>
+      </div>
+
+      <h3 class="ds-subhead">Note</h3>
+      <div class="showcase" style="display:grid;gap:var(--s-4)">
+        <div class="note"><img src="../assets/img/wheat-orange.webp" alt="" width="24" height="30"><p>La date de la Marche 2027 sera annoncée sur l'Instagram du Collectif Pride 28.</p></div>
+        <div class="note note--green"><img src="../assets/img/wheat-green.webp" alt="" width="24" height="30"><p>Merci&#8239;! Ton message est bien parti, on te répond sous 48&nbsp;h.</p></div>
+      </div>
+      <p class="ds-code">.note, .note--green, .note--pink</p>
+
+      <h3 class="ds-subhead">Formulaire</h3>
+      <div class="showcase">
+        <form class="form" onsubmit="event.preventDefault()">
+          <div class="field">
+            <label class="field__label" for="ds-name">Prénom ou pseudo</label>
+            <input id="ds-name" type="text" autocomplete="nickname">
+            <span class="field__hint">Pas besoin de ton vrai nom.</span>
+          </div>
+          <div class="field field--error">
+            <label class="field__label" for="ds-email">Adresse e-mail</label>
+            <input id="ds-email" type="email" value="camille@" aria-describedby="ds-email-err" aria-invalid="true">
+            <span class="field__error" id="ds-email-err">Il manque la fin de l'adresse, par exemple camille@exemple.fr.</span>
+          </div>
+          <div class="field">
+            <label class="field__label" for="ds-subject">C'est à quel sujet&#8239;? <span class="field__optional">(facultatif)</span></label>
+            <select id="ds-subject"><option>J'ai besoin d'en parler</option><option>Demande d'intervention</option><option>Autre</option></select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="ds-message">Ton message</label>
+            <textarea id="ds-message"></textarea>
+          </div>
+          <label class="checkbox" for="ds-consent"><input id="ds-consent" type="checkbox"><span>J'accepte que mes données servent uniquement à me répondre.</span></label>
+          <div><button class="button" type="submit">Envoyer le message</button></div>
+        </form>
+      </div>
+
+      <h3 class="ds-subhead">Numéros d'aide</h3>
+      <div class="showcase">
+        <ul class="helplines" role="list">
+          <li><a class="helplines__number" href="tel:3114">3114</a><span class="helplines__label">Prévention du suicide</span><span class="helplines__hint">Gratuit, 24 h/24</span></li>
+          <li><a class="helplines__number" href="tel:+33148064241">01&nbsp;48&nbsp;06&nbsp;42&nbsp;41</a><span class="helplines__label">SOS Homophobie</span><span class="helplines__hint">Écoute anonyme</span></li>
+          <li><a class="helplines__number" href="tel:112">112</a><span class="helplines__label">Urgences</span><span class="helplines__hint">Depuis n'importe quel téléphone</span></li>
+        </ul>
+      </div>
+      <p class="ds-code">.helplines > li > a.helplines__number + .helplines__label + .helplines__hint</p>
+
+      <h3 class="ds-subhead">Coordonnées</h3>
+      <div class="showcase">
+        <div class="contact-list">
+          <div><h4 class="title title--4">Par e-mail</h4><p><a href="#">contact@exemple.fr</a></p></div>
+          <div><h4 class="title title--4">Nous rencontrer</h4><p class="text-muted">[Lieu, jours et horaires].</p></div>
+        </div>
+      </div>
+      <p class="ds-code">.contact-list > div > .title--4 + p</p>
+
+      <h3 class="ds-subhead">Bloc repliable</h3>
+      <div class="showcase">
+        <details class="disclosure">
+          <summary>Mentions légales et données personnelles</summary>
+          <div class="disclosure__body prose"><h3>Éditeur du site</h3><p>Lorem ipsum dolor sit amet.</p></div>
+        </details>
+      </div>
+      <p class="ds-code">details.disclosure > summary + .disclosure__body</p>
+
+      <h3 class="ds-subhead">Galerie</h3>
+      <div class="showcase">
+        <div class="gallery">
+          <figure class="gallery__main"><img src="https://dummyimage.com/1400x600/d9cfc6/5f5763.png&amp;text=Photo+d%27exemple" alt="Photo d'exemple" width="1400" height="600" loading="lazy"><figcaption>Légende</figcaption></figure>
+          <figure><img src="https://dummyimage.com/600x450/d9cfc6/5f5763.png&amp;text=Photo+d%27exemple" alt="Photo d'exemple" width="600" height="450" loading="lazy"><figcaption>Légende</figcaption></figure>
+          <figure><img src="https://dummyimage.com/600x450/d9cfc6/5f5763.png&amp;text=Photo+d%27exemple" alt="Photo d'exemple" width="600" height="450" loading="lazy"><figcaption>Légende</figcaption></figure>
+          <figure><img src="https://dummyimage.com/600x450/d9cfc6/5f5763.png&amp;text=Photo+d%27exemple" alt="Photo d'exemple" width="600" height="450" loading="lazy"><figcaption>Légende</figcaption></figure>
+        </div>
+      </div>
+      <p class="ds-code">.gallery > figure.gallery__main + figure (21:9, puis 4:3)</p>
+
+      <h3 class="ds-subhead">Liens presse</h3>
+      <div class="showcase">
+        <ul class="press" role="list">
+          <li><a href="#">Titre de l'article</a><span class="press__source">Média</span></li>
+          <li><a href="#">Titre de l'article</a><span class="press__source">Média</span></li>
+        </ul>
+      </div>
+      <p class="ds-code">.press > li > a + .press__source</p>
+
+      <h3 class="ds-subhead">Illustrations</h3>
+      <div class="showcase illus-grid">
+        <figure><img src="../assets/img/logo-texte.webp" alt="" width="96" height="105"><figcaption>logo-texte.webp</figcaption></figure>
+        <figure><img src="../assets/img/logo-simple.webp" alt="" width="84" height="105"><figcaption>logo-simple.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-red.webp" alt="" width="40" height="50"><figcaption>wheat-red.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-orange.webp" alt="" width="40" height="50"><figcaption>wheat-orange.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-yellow.webp" alt="" width="40" height="50"><figcaption>wheat-yellow.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-green.webp" alt="" width="40" height="50"><figcaption>wheat-green.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-blue.webp" alt="" width="40" height="50"><figcaption>wheat-blue.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-purple.webp" alt="" width="40" height="50"><figcaption>wheat-purple.webp</figcaption></figure>
+        <figure><img src="../assets/img/wheat-pink.webp" alt="" width="40" height="50"><figcaption>wheat-pink.webp</figcaption></figure>
+      </div>
+
+      <h3 class="ds-subhead">Paysage et pied de page</h3>
+      <p class="ds-code">.landscape > 6 span.landscape__band, juste avant footer.site-footer (voir ci-dessous)</p>
+    </section>
+  </main>
+
+  <div class="landscape" aria-hidden="true">
+    <span class="landscape__band"></span><span class="landscape__band"></span><span class="landscape__band"></span>
+    <span class="landscape__band"></span><span class="landscape__band"></span><span class="landscape__band"></span>
+  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div><span class="brand"><span><span class="brand__name">Épis Queer 28</span><span class="brand__tagline">Association<br>LGBTQIA+<br>en Eure-et-Loir</span></span></span></div>
+        <div><p class="site-footer__title">Le site</p><ul role="list"><li><a href="../index.html">Accueil</a></li></ul></div>
+
+      </div>
+      <div class="site-footer__bottom"><span>Design system</span></div>
+    </div>
+  </footer>
+</body>
+</html>

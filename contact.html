@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact · Épis Queer 28</title>
+  <meta name="description" content="Écrire à Épis Queer 28, association LGBTQIA+ en Eure-et-Loir : écoute, interventions et formations, Marche des Fiertés, partenariats. Numéros d'aide en cas d'urgence.">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/img/logo-texte.webp" alt="Épis Queer 28" width="272" height="297">
+        <span class="brand__tagline">Association <br>LGBTQIA+<br>en Eure-et-Loir</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul role="list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="marche-des-fiertes.html">Marche des Fiertés</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="container hero">
+      <div>
+        <h1 class="title title--giant">Écris-nous, <span class="title__narrow">on&nbsp;te&nbsp;<span class="hl hl--blue">répond</span>.</span></h1>
+        <p class="lead">Une question, un moment difficile, une envie de t'engager ou un projet avec nous&#8239;? Un·e bénévole te répond sous [X]&nbsp;jours, en toute discrétion. Les proches et les personnes en questionnement sont aussi les bienvenu·es.</p>
+      </div>
+      <img class="hero__illustration" src="https://dummyimage.com/380x440/f8f2ea/5f5763.png&amp;text=Illustration+%C3%A0+venir" alt="" width="380" height="440">
+    </section>
+
+    <section class="container two-cols two-cols--illustrated two-cols--top" style="padding-bottom: var(--s-section)" aria-label="Formulaire et coordonnées">
+      <!-- TODO: connect the form to a sending service (Formspree, Netlify Forms, a PHP script on the host...) -->
+      <form class="form" action="#" method="post">
+        <h2 class="title title--3">Ton message</h2>
+        <div class="field">
+          <label class="field__label" for="name">Prénom ou pseudo <span class="field__optional">(facultatif)</span></label>
+          <input id="name" name="name" type="text" autocomplete="nickname">
+          <span class="field__hint">Pas besoin de ton vrai nom.</span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <span class="field__hint">Seulement pour te répondre.</span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="subject">C'est à quel sujet&#8239;?</label>
+          <select id="subject" name="subject">
+            <option value="ecoute">J'ai besoin d'en parler</option>
+            <option value="intervention">Demande d'intervention ou de formation</option>
+            <option value="marche">Marche des Fiertés</option>
+            <option value="benevolat">Devenir bénévole ou adhérer</option>
+            <option value="partenariat">Partenariat (association, commerce...)</option>
+            <option value="presse">Presse</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <label class="checkbox" for="consent"><input id="consent" name="consent" type="checkbox" required><span>J'accepte que mes données servent uniquement à me répondre. Elles ne sont ni partagées ni conservées après l'échange. <a href="#legal">En savoir plus</a></span></label>
+        <div><button class="button" type="submit">Envoyer le message</button></div>
+      </form>
+
+      <div class="contact-list">
+        <div>
+          <h2 class="title title--4">Par e-mail</h2>
+          <p><a href="mailto:contact@exemple.fr">[contact@exemple.fr]</a></p>
+        </div>
+        <div>
+          <h2 class="title title--4">Interventions et formations</h2>
+          <p class="text-muted">Établissements scolaires, professionnel·les de santé, du social, de la justice, administrations, forces de l'ordre&nbsp;: on intervient pour sensibiliser aux discriminations LGBTQIA+. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p class="text-muted">Choisis «&#8239;Demande d'intervention ou de formation&#8239;» dans le formulaire.</p>
+        </div>
+        <div>
+          <h2 class="title title--4">Nous rencontrer</h2>
+          <p class="text-muted">[Lieu, jours et horaires à compléter]. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div>
+          <h2 class="title title--4">Nous soutenir</h2>
+          <p class="text-muted">Adhésion à 5&nbsp;€ par an, ou don libre. Lorem ipsum dolor sit amet.</p>
+          <div class="actions"><a class="link-strong" href="#">Adhérer</a><a class="link-strong" href="#">Faire un don</a></div>
+        </div>
+        <div>
+          <h2 class="title title--4">Nous suivre</h2>
+          <div class="actions"><a href="#">Instagram</a><a href="#">Facebook</a><a href="https://www.instagram.com/collectif.pride.28/">Collectif Pride 28</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--blue" aria-labelledby="help-title">
+      <div class="container">
+        <span class="eyebrow">Nous ne sommes pas un service d'urgence</span>
+        <h2 class="title title--2" id="help-title" style="margin-bottom: var(--s-7)">Besoin d'aide tout de suite&#8239;?</h2>
+        <ul class="helplines" role="list">
+          <li>
+            <a class="helplines__number" href="tel:3114">3114</a>
+            <span class="helplines__label">Prévention du suicide</span>
+            <span class="helplines__hint">Gratuit, 24h/24, 7j/7</span>
+          </li>
+          <li>
+            <a class="helplines__number" href="tel:+33148064241">01&nbsp;48&nbsp;06&nbsp;42&nbsp;41</a>
+            <span class="helplines__label">SOS Homophobie</span>
+            <span class="helplines__hint">Écoute anonyme face aux LGBTIphobies</span>
+          </li>
+          <li>
+            <a class="helplines__number" href="tel:17">17</a>
+            <span class="helplines__label">Police secours</span>
+            <span class="helplines__hint">En cas de danger immédiat</span>
+          </li>
+          <li>
+            <a class="helplines__number" href="tel:112">112</a>
+            <span class="helplines__label">Urgences</span>
+            <span class="helplines__hint">Numéro européen, depuis n'importe quel téléphone</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container two-cols two-cols--top" style="padding-top: var(--s-section)" aria-labelledby="report-title">
+      <h2 class="title title--2" id="report-title">Victime de <span class="hl hl--pink">discrimination</span> ou d'agression&#8239;?</h2>
+      <div class="prose">
+        <p>Tu n'es pas seul·e. On peut t'écouter, t'orienter et t'accompagner dans tes démarches, y compris pour porter plainte. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p><a class="link-strong" href="#name">Nous écrire</a></p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-top: var(--s-section)" aria-label="Informations légales">
+      <details class="disclosure" id="legal">
+        <summary>Mentions légales et données personnelles</summary>
+        <div class="disclosure__body prose">
+          <h3>Éditeur du site</h3>
+          <p>Épis Queer 28, association loi 1901. [Adresse du siège]. [Numéro RNA]. Lorem ipsum dolor sit amet.</p>
+          <h3>Responsable de la publication</h3>
+          <p>[Prénom Nom], [fonction].</p>
+          <h3>Hébergement</h3>
+          <p>Le site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. <a href="https://github.com">github.com</a></p>
+          <h3>Données personnelles</h3>
+          <p>Pour assurer la sécurité du service, GitHub enregistre l'adresse IP des personnes qui consultent le site (voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>). Épis Queer 28 n'a pas accès à ces données.</p>
+          <p>Les informations envoyées par le formulaire servent uniquement à te répondre. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tu peux demander à consulter ou supprimer tes données en nous écrivant.</p>
+          <h3>Cookies et mesure d'audience</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <div class="landscape" aria-hidden="true">
+    <span class="landscape__band"></span><span class="landscape__band"></span><span class="landscape__band"></span>
+    <span class="landscape__band"></span><span class="landscape__band"></span><span class="landscape__band"></span>
+  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span>
+              <span class="brand__name">Épis Queer 28</span>
+              <span class="brand__tagline">Association <br>LGBTQIA+<br>en Eure-et-Loir</span>
+            </span>
+          </a>
+          <p style="margin-top: var(--s-4)">Association loi 1901.</p>
+        </div>
+        <nav aria-label="Pied de page">
+          <p class="site-footer__title">Le site</p>
+          <ul role="list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="marche-des-fiertes.html">Marche des Fiertés</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="site-footer__title">Nous suivre</p>
+          <ul role="list">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="site-footer__title">Besoin d'aide tout de suite</p>
+          <ul role="list">
+            <li>Prévention du suicide&nbsp;: <a href="tel:3114">3114</a></li>
+            <li>SOS Homophobie&nbsp;: <a href="tel:+33148064241">01&nbsp;48&nbsp;06&nbsp;42&nbsp;41</a></li>
+            <li>Urgences&nbsp;: <a href="tel:112">112</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 Épis Queer 28</span>
+        <a href="contact.html#legal">Mentions légales</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Open the legal notice when the page is reached through #legal
+    const legal = document.getElementById("legal");
+    const openLegal = () => { if (location.hash === "#legal") legal.open = true; };
+    openLegal();
+    addEventListener("hashchange", openLegal);
+
+    // Preselect the subject when arriving from a link such as contact.html?sujet=intervention
+    const subject = new URLSearchParams(location.search).get("sujet");
+    const option = subject && document.querySelector(`#subject option[value="${CSS.escape(subject)}"]`);
+    if (option) option.selected = true;
+  </script>
+</body>
+</html>
