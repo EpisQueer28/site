@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B.A.M</title>
+<style>
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font: 1.25rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 1rem 1.25rem 4rem; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: .5rem 0 .25rem; }
+.subtitle { margin: 0 0 1.25rem; color: #444; }
+h2 { font-size: 1.5rem; line-height: 1.25; margin: 1rem 0 1.5rem; }
+a { color: #000; }
+ol { margin: 0; padding: 0; list-style: none; counter-reset: song; }
+li { counter-increment: song; border-top: 1px solid #ddd; }
+li:last-child { border-bottom: 1px solid #ddd; }
+li a { display: flex; gap: .75rem; padding: .9rem 0; text-decoration: none; }
+li a::before { content: counter(song) "."; min-width: 1.75rem; color: #555; }
+article { display: none; }
+article:target { display: block; }
+body:has(article:target) #songs { display: none; }
+.bar {
+  position: sticky; top: 0;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+  margin: 0 -1.25rem;
+  padding: .75rem 1.25rem;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+.bar a { font-weight: bold; text-decoration: none; flex: none; }
+.bar span { font-size: 1rem; color: #444; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lyrics { white-space: pre-line; margin: 0 0 1.5em; }
+</style>
+</head>
+<body>
+<main>
+
+<section id="songs">
+<h1>Brigade d'Action Musicale</h1>
+<p class="subtitle">Paroles des chants</p>
+<ol>
+<li><a href="#deux-passions">J'ai deux passions (la fanfare, la révolution)</a></li>
+<li><a href="#hymne-des-femmes">L'Hymne des femmes</a></li>
+</ol>
+</section>
+
+<article id="deux-passions">
+<div class="bar"><a href="#">Retour</a><span>Brigade d'Action Musicale</span></div>
+<h2>J'ai deux passions (la fanfare, la révolution)</h2>
+<p class="lyrics">Lorem ipsum dolor sit amet
+Consectetur adipiscing elit
+Sed do eiusmod tempor
+Incididunt ut labore</p>
+<p class="lyrics">Ut enim ad minim veniam
+Quis nostrud exercitation
+Ullamco laboris nisi
+Ut aliquip ex ea commodo</p>
+</article>
+
+<article id="hymne-des-femmes">
+<div class="bar"><a href="#">Retour</a><span>Brigade d'Action Musicale</span></div>
+<h2>L'Hymne des femmes</h2>
+<p class="lyrics">Lorem ipsum dolor sit amet
+Consectetur adipiscing elit
+Sed do eiusmod tempor
+Incididunt ut labore</p>
+<p class="lyrics">Duis aute irure dolor
+In reprehenderit in voluptate
+Velit esse cillum dolore
+Eu fugiat nulla pariatur</p>
+</article>
+
+</main>
+</body>
+</html>
